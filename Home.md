@@ -11,14 +11,18 @@ If you want to support what we do, or if you enjoy reading things on paper, you 
 ## Videos
 
 + _2022-03-01_: [🇫🇷 De la Création au Déploiement d’Applications {shiny} avec {golem}](https://www.youtube.com/watch?v=nfP-mGIsqVs), Lille RUG
++ _2021-07-28_: [Creating a Shiny Dashboard as a Tool for Learning Git](https://youtu.be/T3gqyHkf87U?t=1949) ([Elizabeth Brown, Mango Solutions](https://github.com/e815135))
 + _2021-07-12_: [🇫🇷 Conception d'applications Shiny avec {golem}](https://www.youtube.com/watch?v=0f5Me1PFGDs), Rencontres R 2021.
 + _2021-05-18_: [Mastering Shiny Book Club: the golem package](https://www.youtube.com/watch?v=Vq2GKCbfpTI)
 + _2020-08-27_: [Production R Shiny Made Easy-the Golem Framework](https://www.youtube.com/embed/Xl-xb7y15Ls) ([Liz Nelson](https://www.liz-nelson.com/), [Cleveland R User Group](https://www.meetup.com/fr-FR/Cleveland-UseR-Group/events/272278966/))
++ _202-06-25_: [Golem: Framework for Building Production-Grade Shiny Apps](https://www.onebridge.tech/webinars/golem-framework-for-building-production-grade-shiny-apps)
 + _2020-04-27_ [Engineering Shiny Apps with {golem}](https://youtu.be/aY5ekC4-WQs?t=1784), Bristol Online Meetup
 + _2020-01-30_: [Production-grade Shiny Apps with golem](https://www.rstudio.com/resources/rstudioconf-2020/production-grade-shiny-apps-with-golem/), rstudio::conf(2020L), San Fransisco
 + _2019-11-28_: [🇫🇷 Introduction au package {golem}](https://www.youtube.com/embed/6qI4NzxlAFU)
++ _2019-08-22_: [Creating (and Reviving) Shiny apps with {golem}!](https://rpodcast.gitlab.io/golem_rpharma2019/#1) ([Eric Nantz](https://r-podcast.org/))
 + _2019-08-03_: [Golem: A Framework for Building Robust & Production Ready Shiny Apps](https://www.youtube.com/watch?v=tCAan6smrjs), useR!2019
 + _2019-07-25_: [Demonstration of the {golem} package](https://www.youtube.com/watch?v=3-p9XLvoJV0) - Shiny Developer Series
++ _2019-07-17_: [🇵🇹 Usando o pacote golem para criar Shiny Apps com o R](https://www.youtube.com/watch?v=CRYxSBMxaSI)
 
 ## Slidedecks 
 
