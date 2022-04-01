@@ -36,6 +36,8 @@ If you want to support what we do, or if you enjoy reading things on paper, you 
 
 ## Articles and blogposts 
 
++ _2021-05-22_: [Using {shiny.i18n} with {golem} for server-side translation](https://discindo.org/post/using-shiny-i18n-with-golem-for-server-side-translation/) ([discindo](https://discindo.org/about/))
++ _2021-03-06_: [Spring Cleaning Tips - Make Proper Shiny Development](https://mirai-solutions.ch/news/2021/03/06/announcing-ws-adv-shiny-dev/) ([Mirai Solutions](https://mirai-solutions.ch/))
 + _2020-09-27_: [Building apps with {shinipsum} and {golem}](https://www.brodrigues.co/blog/2020-09-27-golemdemo/) ([Bruno Rodrigues](https://www.brodrigues.co/))
 + _2020-07-17_: [Production-Grade R Shiny with Golem: Prototyping](https://towardsdatascience.com/production-grade-r-shiny-with-golem-prototyping-51b03f37c2a9) ([Liz Nelson](https://www.liz-nelson.com/), Towards Data Science)
 + _2019-04-30_: [Building a Shiny App as a Package](https://rtask.thinkr.fr/building-a-shiny-app-as-a-package/)
