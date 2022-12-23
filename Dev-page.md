@@ -29,3 +29,17 @@ options(languageserver.formatting_style = function(options) {
   grkstyle::grk_style_transformer()
 })
 ```
+
+## Testing a golem version 
+
+```
+# Launch a docker that will hang
+docker run -d rocker/verse:latest
+```
+
+Attach an IDE
+
+![Screenshot 2022-12-23 at 11 03 06](https://user-images.githubusercontent.com/17936236/209315827-68c624c2-edea-4267-8c91-9fdc1f72fb69.png)
+
+Launch an R session and install the latest dev version of {golem}
+
