@@ -34,7 +34,7 @@ options(languageserver.formatting_style = function(options) {
 
 ```
 # Launch a docker that will hang
-docker run -d rocker/verse:latest
+docker run -d --rm rocker/shiny:latest tail -f /dev/null
 ```
 
 Attach an IDE
@@ -43,3 +43,7 @@ Attach an IDE
 
 Launch an R session and install the latest dev version of {golem}
 
+```r
+install.packages(c("pak"))
+pak::pak("thinkr-open/golem@dev")
+```
